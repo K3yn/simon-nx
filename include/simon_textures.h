@@ -4,4 +4,5 @@
 
 
 void load_textures(void);
+void free_textures(void);
 #endif
