@@ -1,5 +1,4 @@
-# Simon NX v0.2
-
+# Simon NX v0.3
 A work in progress memory game.
 
 Simon is an electronic game of memory skill invented by Ralph H. Baer and Howard J. Morrison,
@@ -37,10 +36,13 @@ Controls :
 
 
 Changelog :
-
+v0.3
+	- Support for IBL
+	- Changes to the scoring system.
+	- Added support for multiple users.
+	- Adjustments to the color on/off sequences during gameplay.	
 v0.2
 	- Added 2 levels of difficulty.
 	- Change sounds.
-	-
 v0.1
 	- Initial Release.
