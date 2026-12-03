@@ -46,5 +46,6 @@ v0.3
 v0.2
 	- Added 2 levels of difficulty.
 	- Change sounds.
+	
 v0.1
 	- Initial Release.
