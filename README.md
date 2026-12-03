@@ -40,7 +40,8 @@ v0.3
 	- Support for IBL
 	- Changes to the scoring system.
 	- Added support for multiple users.
-	- Adjustments to the color on/off sequences during gameplay.	
+	- Adjustments to the color on/off sequences during gameplay.
+	
 v0.2
 	- Added 2 levels of difficulty.
 	- Change sounds.
