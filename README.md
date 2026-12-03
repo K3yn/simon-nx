@@ -36,6 +36,7 @@ Controls :
 
 
 Changelog :
+
 v0.3
 	- Support for IBL
 	- Changes to the scoring system.
