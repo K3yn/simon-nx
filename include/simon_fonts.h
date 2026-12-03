@@ -1,7 +1,21 @@
-#ifndef simon_fonts_H
-#define simon_fonts_H
+#ifndef SIMON_FONTS_H
+#define SIMON_FONTS_H
 
-TTF_Font  *Roboto, *Roboto_large, *Roboto_50, *Roboto_60, *Roboto_80, *Roboto_max;
+#include <SDL2/SDL.h>
+#include <SDL2/SDL_ttf.h>
+#include <stdbool.h>
 
-void load_fonts(void);
+bool initSimonFonts(void);
+void cleanupSimonFonts(void);
+
+// Fuente Regular (Normal)
+void drawSimonTextRegular(SDL_Renderer* renderer, const char* text, int x, int y, int size, SDL_Color color);
+void drawSimonTextRegularCentered(SDL_Renderer* renderer, const char* text, int y, int size, SDL_Color color);
+void drawSimonTextRegularRightAligned(SDL_Renderer* renderer, const char* text, int rightX, int y, int size, SDL_Color color);
+
+// Fuente Bold (Negrita)
+void drawSimonTextBold(SDL_Renderer* renderer, const char* text, int x, int y, int size, SDL_Color color);
+void drawSimonTextBoldCentered(SDL_Renderer* renderer, const char* text, int y, int size, SDL_Color color);
+void drawSimonTextBoldRightAligned(SDL_Renderer* renderer, const char* text, int rightX, int y, int size, SDL_Color color);
+
 #endif
